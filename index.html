@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Add Prodcuts</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <!-- font awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <section class="py-4">
+        <!-- start product details -->
+      <div class="container">
+        <h1 class="py-3">Product</h1>
+        <div class="mb-4">
+          <label for="">Product Name</label>
+          <input type="text" class="form-control" id="productName"/>
+        </div>
+        <div class="mb-4 w-25">
+          <label for="">Product Price</label>
+          <input type="number" class="form-control" id="productPrice" />
+        </div>
+        <div class="mb-4">
+          <label for="">Product Categ</label>
+          <input type="text" class="form-control" id="productCateg"/>
+        </div>
+        <div class="mb-4">
+          <label for="">Product Desc</label>
+          <input type="text" class="form-control" id="productDesc"/>
+        </div>
+        <div class="mb-4 w-25">
+          <label for="">Product Count</label>
+          <input type="number" class="form-control" id="productCount" />
+        </div>
+        <button type="button" class="addProduct btn btn-primary" id="addProduct">
+          Add Product
+        </button>
+        <button type="button" class="deleteAll btn btn-danger" onclick="deleteAll()">
+          Delete All
+        </button>
+        <!-- end product details -->
+        
+        <!-- start search input -->
+        <input type="text" class="w-50 form-control my-5 m-auto" placeholder="Search..."/ onkeyup="searchProduct(this.value)">
+        <!-- end search input -->
+
+        <!-- start table -->
+        <table class="table table-bordered mt-3 text-center">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Product Name</th>
+                    <th>Price</th>
+                    <th>Categ</th>
+                    <th>Desc</th>
+                    <th>Delete</th>
+                    <th>Update</th>
+                </tr>
+            </thead>
+            <tbody id="tbody"></tbody>
+        </table>
+        <!-- end table -->
+      </div>
+    </section>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
